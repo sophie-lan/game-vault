@@ -1,0 +1,42 @@
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# IDEA file
+.idea/
+*.iml
+
+# Build output
+target/
+
+# Uploaded files
+upload/
+
+# Sensitive config — copy jdbc.properties.example and fill in your credentials
+jdbc.properties
+
+# Personal task notes (not part of the project)
+TODO.md
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# virtual machine crash logs
+hs_err_pid*
